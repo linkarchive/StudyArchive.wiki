@@ -212,7 +212,8 @@
         3. MSW는 쿠키, 이진 응답(예: 이미지) 등 요청의 정교한 측면을 처리할 수 있습니다.
         4. 서버 요청 시 사용할 메소드를 바꿀 수 있고, MSW는 어떤 메소드를 사용하든 작동합니다.
             
-            ![스크린샷 2023-06-27 오후 1.59.27.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/32488875-6b36-495f-8438-4e70614def69/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-06-27_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_1.59.27.png)
+<img width="1032" alt="스크린샷 2023-06-27 오후 1 59 27" src="https://github.com/linkarchive/StudyArchive/assets/79697414/fb6b4940-9aaf-4596-9faf-815d6e818011">
+
             
     - msw 설정 번거롭네여^^…
         - Create handlers
@@ -374,7 +375,9 @@
       }, [optionType]);
     ```
     
-    ![스크린샷 2023-07-18 오전 1.02.42.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7152e233-8eb5-411c-9af7-744ee32bdd79/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-07-18_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_1.02.42.png)
+    
+<img width="667" alt="스크린샷 2023-07-18 오전 1 02 42" src="https://github.com/linkarchive/StudyArchive/assets/79697414/8a69904e-95f7-4565-80cb-8fff49d8e45c">
+
     
     1. 테스트 코드 컴포넌트가 렌더링
     2. 컴포넌트에서 네트워크 패치가 발생
